@@ -1,6 +1,6 @@
 ## Getting started
 
-Some WIP notes on using the CUE VSCode extension.
+Some WIP notes on using the CUE VSCode extension, that build on the [Quick Start guide](https://github.com/cue-lang/vscode-cue):
 
 * Use the Command Palette, `Shift+Command+P` (Mac) / `Ctrl+Shift+P`
   (Windows/Linux), to run CUE-specific commands. They are all prefixed with
