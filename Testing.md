@@ -10,7 +10,7 @@ cover these situations:
 1. Ensuring we get an error message when the cmd/cue version used does not
    support the LSP (as determined by `cue help lsp` returning an error). e.g.
    by using v0.10.0.
-1. Ensuring we get an error when the configured `languageServerCommand` is a
+1. Ensuring we get an error when the configured `cueCommand` is a
    non-simple relative path, e.g. `./cue`.
 1. Verifying that the extension sees and response to runtime configuration
    changes, and that `cue lsp` is started/stopped according to the resulting
@@ -19,4 +19,6 @@ cover these situations:
    config set for the extension (i.e. we rely on defaults), open a CUE file to 
    start the LSP and ensure that we use `cue` from `PATH`. 
 1. Similarly, in a folder/workspace where we have a configuration setting for 
-   `languageServerCommand` as a valid value, ensure that the LSP runs.
+   `cueCommand` as a valid value, ensure that the LSP runs.
+1. With an absolute `cueCommand` value that points to a non-existent path, ensure
+   that we get an error shown to the user somewhere (??).
