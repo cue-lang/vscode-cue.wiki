@@ -1,0 +1,24 @@
+## Testing
+
+For now, we do not have any (meaningful) end-to-end/integration tests. For now
+therefore we run through the following scenarios offline using VSCode. This list
+could/should form the basis for the later addition of real automated tests that
+cover these situations:
+
+1. Ensuring that we get an error message when opening a CUE file in untitled
+   workspace mode (see comment 'Extension instances and configuration').
+1. Ensuring that we get an error message when trying to start the LSP via the
+   command, but in a configuration state of `useLanguageServer: false`.
+1. Ensuring we get an error message when the cmd/cue version used does not
+   support the LSP (as determined by `cue help lsp` returning an error). e.g.
+   by using v0.10.0.
+1. Ensuring we get an error when the configured `languageServerCommand` is a
+   non-simple relative path, e.g. `./cue`.
+1. Verifying that the extension sees and response to runtime configuration
+   changes, and that `cue lsp` is started/stopped according to the resulting
+   configuration.
+1. In a folder/workspace with zero config, and ensuring that we have no global 
+   config set for the extension (i.e. we rely on defaults), open a CUE file to 
+   start the LSP and ensure that we use `cue` from `PATH`. 
+1. Similarly, in a folder/workspace where we have a configuration setting for 
+   `languageServerCommand` as a valid value, ensure that the LSP runs.
