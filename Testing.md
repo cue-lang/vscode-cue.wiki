@@ -1,5 +1,3 @@
-## Testing
-
 For now, we do not have any (meaningful) end-to-end/integration tests. For now
 therefore we run through the following scenarios offline using VSCode. This list
 could/should form the basis for the later addition of real automated tests that
