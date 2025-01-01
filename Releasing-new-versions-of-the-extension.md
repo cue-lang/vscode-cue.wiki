@@ -15,3 +15,5 @@ Some WIP notes on the checklist to perform when cutting a new release with versi
 ```
 
 * Verify that VSCode can successfully install the new version.
+* Run the [tests](https://github.com/cue-lang/vscode-cue/wiki/Testing) against this new version to ensure
+  that all is well.
