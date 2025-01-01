@@ -1,3 +1,5 @@
+## Getting started
+
 Some WIP notes on using the CUE VSCode extension.
 
 * Use the Command Palette, `Shift+Command+P` (Mac) / `Ctrl+Shift+P`
