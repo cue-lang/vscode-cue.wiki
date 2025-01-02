@@ -16,7 +16,7 @@ cover these situations:
    non-simple relative path, e.g. `./cue`.
 1. Verifying that the extension sees and responds to runtime configuration
    changes, and that `cue lsp` is started/stopped according to the resulting
-   configuration.
+   configuration, including updating the version number in the status bar.
 1. In a folder/workspace with zero config, and ensuring that we have no global 
    config set for the extension (i.e. we rely on defaults), open a CUE file to 
    start the LSP and ensure that we use `cue` from `PATH`. 
