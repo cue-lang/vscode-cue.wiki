@@ -19,7 +19,8 @@ cover these situations:
    configuration, including updating the version number in the status bar.
 1. In a folder/workspace with zero config, and ensuring that we have no global 
    config set for the extension (i.e. we rely on defaults), open a CUE file to 
-   start the LSP and ensure that we use `cue` from `PATH`. 
+   start the LSP (which will rely on `cmd/cue` in `PATH`) and ensure that we 
+   use `cue` from `PATH`. 
 1. Similarly, in a folder/workspace where we have a configuration setting for 
    `cueCommand` as a valid value, ensure that the LSP runs and that we see the 
    `:zap:` icon in the status bar.
