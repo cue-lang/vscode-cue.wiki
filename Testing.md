@@ -9,7 +9,7 @@ cover these situations:
    `.cue` file anywhere.
 1. Ensuring that we get an error message when trying to start the LSP via the
    command, but in a configuration state of `useLanguageServer: false`.
-1. Ensuring we get an error message when the cmd/cue version used does not
+1. Ensuring we get an error message when the `cmd/cue` version used does not
    support the LSP (as determined by `cue help lsp` returning an error). e.g.
    by using v0.10.0.
 1. Ensuring we get an error when the configured `cueCommand` is a
