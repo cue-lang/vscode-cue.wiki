@@ -14,7 +14,7 @@ cover these situations:
    by using v0.10.0.
 1. Ensuring we get an error when the configured `cueCommand` is a
    non-simple relative path, e.g. `./cue`.
-1. Verifying that the extension sees and response to runtime configuration
+1. Verifying that the extension sees and responds to runtime configuration
    changes, and that `cue lsp` is started/stopped according to the resulting
    configuration.
 1. In a folder/workspace with zero config, and ensuring that we have no global 
