@@ -4,7 +4,9 @@ could/should form the basis for the later addition of real automated tests that
 cover these situations:
 
 1. Ensuring that we get an error message when opening a CUE file in untitled
-   workspace mode (see comment 'Extension instances and configuration').
+   workspace mode (see comment 'Extension instances and configuration'). This is
+   easiest achieved by closing any existing workspace/folder, and opening a single
+   `.cue` file anywhere.
 1. Ensuring that we get an error message when trying to start the LSP via the
    command, but in a configuration state of `useLanguageServer: false`.
 1. Ensuring we get an error message when the cmd/cue version used does not
