@@ -8,7 +8,7 @@ For the purposes of these tests, the following scenario "shorthands" are delcare
 * A **valid workspace** refers to a VSCode workspace rooted in a directory that 
   defines a CUE module (i.e. contains `cue.mod/module.cue`).
 
-## Sad path tests
+## Happy-path tests
 
 1. Verify that for a **valid workspace** the extension sees and responds 
    to runtime configuration changes, and that `cue lsp` is started/stopped according 
@@ -23,7 +23,7 @@ For the purposes of these tests, the following scenario "shorthands" are delcare
 1. Ensure that in a **valid workspace** we are able to format a `.cue` file via 
    the right-click menu.
 
-## Sad path tests
+## Sad-path tests
 
 1. Ensuring that we get an error message when opening a CUE file in untitled
    workspace mode (see comment 'Extension instances and configuration'). This is
