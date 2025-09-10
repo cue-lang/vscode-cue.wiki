@@ -4,7 +4,7 @@ Some WIP notes on the checklist to perform when cutting a new release with versi
   is updated to correspond to `$version`, the version you plan to release, in a 
   commit `$commit` and that the trybots pass against this commit.
 * Make sure that a [correctly scoped Personal Access Token](https://code.visualstudio.com/api/working-with-extensions/publishing-extension#get-a-personal-access-token) exists for the Microsoft account that has permissions to update the extension in the Marketplace. 
-  - It *appears* that expired PATs are entirely deleted from the Azure DevOps UI, as opposed to persisting alongside some marker that they've expired. Therefore an empty PAT UI page ("No Personal Access Token exist") doesn't necessarily indicate that you're logged in with the incorrect Microsoft account.
+  - It *appears* that expired PATs are entirely deleted from the Azure DevOps UI, as opposed to persisting alongside some marker that they've expired. Therefore an empty PAT UI page ("No Personal Access Tokens exist") doesn't necessarily indicate that you're logged in with the incorrect Microsoft account.
 * [Create a new tag](https://review.gerrithub.io/admin/repos/cue-lang/vscode-cue,tags) 
   with `$version` against `$commit` as `chiefcueckoo`.
 * Verify that the trybot [workflows run successfully](https://github.com/cue-lang/vscode-cue/actions) 
