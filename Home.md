@@ -22,4 +22,4 @@ Some WIP notes on using the CUE VSCode extension, that build on the [Quick Start
 
 ## Other reading
 
-The main [`cue lsp`](https://github.com/cue-lang/cue/wiki/cue-lsp) wiki might also be of interest.
+The main [`cue lsp`](https://github.com/cue-lang/cue/wiki/LSP:-Getting-started) wiki might also be of interest.
